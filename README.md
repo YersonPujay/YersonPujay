@@ -1,20 +1,29 @@
 [![Yerson Pujay · Desarrollador web en Lima, Perú](./portada-cyberpunk.gif)](https://trazorastudio.vercel.app/#proyectos)
 
 <p align="center">
-  <a href="https://trazorastudio.vercel.app/#proyectos"><strong>Portafolio en Trazora Studio</strong></a>
+  <a href="https://trazorastudio.vercel.app/#proyectos"><strong>Ver portafolio en Trazora Studio</strong></a>
   &nbsp; · &nbsp;
-  <a href="https://www.linkedin.com/in/yerson-pujay-0919bb247/">LinkedIn</a>
+  <a href="https://www.linkedin.com/in/yerson-pujay-0919bb247/"><strong>Contactarme en LinkedIn</strong></a>
 </p>
 
-Estudio Ingeniería de Sistemas e Informática en la UTP. Desarrollo sitios web con **JavaScript** y aplicaciones con **Java y MySQL**. Busco prácticas en desarrollo de software.
+Estudio Ingeniería de Sistemas e Informática en la UTP y busco **prácticas en desarrollo de software**. Creo sitios web con JavaScript y aplicaciones en Java.
 
-## Proyectos en Java
+## Proyectos en equipo con Java
 
-**[INTI AIR](https://github.com/YersonPujay/INTIAIR) · Reservas de vuelos**  
-Con mi equipo desarrollé una API REST para buscar vuelos por ruta y fecha. Usamos transacciones en MySQL para evitar que dos pasajeros reserven el mismo asiento.
-
-**[CineLost](https://github.com/YersonPujay/CineLost) · Objetos perdidos en salas de cine**  
-Creamos una aplicación de escritorio con Java Swing. Una cola permite atender los reclamos en orden de llegada y un archivo local conserva el historial de devoluciones.
+<table>
+  <tr>
+    <td width="50%" valign="top">
+      <a href="https://github.com/YersonPujay/INTIAIR"><img src="./inti-air.svg" width="100%" alt="INTI AIR · Reservas de vuelos"></a>
+      <p><strong>Reservas de vuelos · API REST y MySQL</strong><br>Para evitar reservas duplicadas, bloqueamos la fila del vuelo en MySQL y comprobamos el asiento antes de confirmar la compra.</p>
+      <a href="https://github.com/YersonPujay/INTIAIR/blob/main/src/main/java/com/intiair/dao/ReservaDAO.java#L98-L152"><strong>Ver transacción</strong></a> · <a href="https://github.com/YersonPujay/INTIAIR">Repositorio</a>
+    </td>
+    <td width="50%" valign="top">
+      <a href="https://github.com/YersonPujay/CineLost"><img src="./cinelost.svg" width="100%" alt="CineLost · Objetos perdidos en cines"></a>
+      <p><strong>Objetos perdidos · Java Swing</strong><br>Una cola ordena los reclamos por llegada. Antes de registrar una devolución, el operador debe verificar al dueño del objeto.</p>
+      <a href="https://github.com/YersonPujay/CineLost/blob/main/src/cinelost/negocio/GestorObjetos.java#L361-L380"><strong>Ver devolución</strong></a> · <a href="https://github.com/YersonPujay/CineLost#ejecuci%C3%B3n-local">Guía de uso</a>
+    </td>
+  </tr>
+</table>
 
 ## Proyectos web
 
@@ -23,25 +32,25 @@ Creamos una aplicación de escritorio con Java Swing. Una cola permite atender l
 <table>
   <tr>
     <td width="50%" valign="top">
-      <a href="https://trazorastudio.vercel.app/#proyectos"><img src="./portafolio-web.png" width="100%" alt="Trazora Studio, mi portafolio web"></a>
-      <p>En Trazora Studio, cada plan de diseño web abre una consulta personalizada por WhatsApp.</p>
+      <a href="https://trazorastudio.vercel.app/#proyectos"><img src="./trazora-studio.svg" width="100%" alt="Trazora Studio, mi portafolio web"></a>
+      <p>Reuní mis sitios web en un portafolio. Cada plan abre una consulta por WhatsApp con el servicio elegido.</p>
       <a href="https://trazorastudio.vercel.app/#proyectos"><strong>Ver portafolio</strong></a>
     </td>
     <td width="50%" valign="top">
       <a href="https://interconexion-world.vercel.app/"><img src="./interconexion-world.png" width="100%" alt="Interconexión World"></a>
-      <p>Programé los filtros de preguntas frecuentes y la validación del formulario de reclamos.</p>
+      <p>Programé filtros para buscar preguntas frecuentes y validé los datos del formulario de reclamos.</p>
       <a href="https://interconexion-world.vercel.app/"><strong>Ver sitio</strong></a> · <a href="https://github.com/YersonPujay/interconexion-world">Código</a>
     </td>
   </tr>
   <tr>
     <td width="50%" valign="top">
       <a href="https://urban-barber-seven.vercel.app/"><img src="./urban-barber.png" width="100%" alt="Urban Barber"></a>
-      <p>Catálogo de servicios de barbería, galería de cortes y formulario para reservar una cita.</p>
+      <p>Los clientes pueden explorar cortes, comparar servicios y solicitar una cita en la barbería.</p>
       <a href="https://urban-barber-seven.vercel.app/"><strong>Ver sitio</strong></a> · <a href="https://github.com/YersonPujay/urban-barber">Código</a>
     </td>
     <td width="50%" valign="top">
       <a href="https://trierra-restaurant.vercel.app/"><img src="./trierra-restaurant.png" width="100%" alt="TRIERRA Restaurant"></a>
-      <p>Carta interactiva de cocina peruana por regiones y reserva de mesas paso a paso.</p>
+      <p>La carta permite explorar platos peruanos por región y reservar una mesa paso a paso.</p>
       <a href="https://trierra-restaurant.vercel.app/"><strong>Ver sitio</strong></a> · <a href="https://github.com/YersonPujay/trierra-restaurant">Código</a>
     </td>
   </tr>
